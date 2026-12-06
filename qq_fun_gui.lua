@@ -1,9 +1,3 @@
---[[
-    QQ Fun GUI  -  Version: hello world
-    Tabs: Movement | Abilities | World | Theme | Settings
-    RightShift hides / shows the window. Re-executing cleans up the previous run.
-]]
-
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local UIS = game:GetService("UserInputService")
