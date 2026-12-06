@@ -191,7 +191,7 @@ new("Frame", { BackgroundColor3 = C.line, BorderSizePixel = 0, Position = UDim2.
 
 local footer = new("Frame", { BackgroundColor3 = C.bg, BorderSizePixel = 0, Position = UDim2.new(0, 0, 1, -20), Size = UDim2.new(1, 0, 0, 20) }, main)
 label(footer, "Version: hello world", 11, C.dim, UDim2.fromOffset(10, 0), UDim2.new(0.6, -10, 1, 0))
-label(footer, "RightShift = toggle", 11, C.dim, UDim2.new(0.6, 0, 0, 0), UDim2.new(0.4, -10, 1, 0), Enum.TextXAlignment.Right)
+label(footer, "RightControl = toggle", 11, C.dim, UDim2.new(0.6, 0, 0, 0), UDim2.new(0.4, -10, 1, 0), Enum.TextXAlignment.Right)
 
 local content = new("Frame", {
 	BackgroundColor3 = C.panel, BorderSizePixel = 0, Position = UDim2.fromOffset(8, 70), Size = UDim2.new(1, -16, 1, -98),
