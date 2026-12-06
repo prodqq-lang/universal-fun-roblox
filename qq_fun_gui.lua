@@ -889,7 +889,7 @@ connect(LocalPlayer.CharacterAdded, function(char)
 end)
 
 connect(UIS.InputBegan, function(input)
-	if input.KeyCode == Enum.KeyCode.RightShift then
+	if input.KeyCode == Enum.KeyCode.RightControl then
 		main.Visible = not main.Visible
 	end
 end)
